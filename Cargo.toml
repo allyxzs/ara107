@@ -1,0 +1,18 @@
+[package]
+name = "ara107"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 107 Git do Zero — versionamento essencial para quem está começando, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara107"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara107"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
