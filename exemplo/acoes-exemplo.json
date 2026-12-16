@@ -1,0 +1,14 @@
+{
+  "acoes": [
+    { "tipo": "escrever", "arquivo": "diario.txt", "conteudo": "Dia 1: comecei a aprender Git.\n" },
+    { "tipo": "add", "arquivo": "diario.txt" },
+    { "tipo": "commit", "mensagem": "primeiro dia no diário" },
+    { "tipo": "branch", "nome": "experimento" },
+    { "tipo": "checkout", "nome": "experimento" },
+    { "tipo": "escrever", "arquivo": "experimento.txt", "conteudo": "Uma ideia para testar sem medo.\n" },
+    { "tipo": "add", "arquivo": "." },
+    { "tipo": "commit", "mensagem": "ideia no experimento" },
+    { "tipo": "checkout", "nome": "main" },
+    { "tipo": "merge", "nome": "experimento" }
+  ]
+}
