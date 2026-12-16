@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo ARA 107: grafo de commits com branch">
+  <rect width="120" height="120" rx="26" fill="#17181c"/>
+  <g fill="none" stroke="#f43f5e" stroke-width="4">
+    <path d="M38 96 L38 24"/>
+    <path d="M38 70 C 38 50, 82 56, 82 38"/>
+    <path d="M82 38 C 82 58, 38 52, 38 38" opacity="0.45"/>
+  </g>
+  <circle cx="38" cy="96" r="9" fill="#1f2026" stroke="#e5e7eb" stroke-width="3"/>
+  <circle cx="38" cy="70" r="9" fill="#1f2026" stroke="#f43f5e" stroke-width="3"/>
+  <circle cx="82" cy="38" r="9" fill="#2a1218" stroke="#fb7185" stroke-width="3"/>
+  <circle cx="38" cy="24" r="10" fill="#f43f5e" stroke="#fecdd3" stroke-width="3"/>
+</svg>

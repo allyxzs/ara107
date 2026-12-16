@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 254" role="img" aria-label="Commits por branch na demonstração">
+<rect width="920" height="254" rx="18" fill="#17181c"/>
+<text x="36" y="46" font-family="Verdana, sans-serif" font-size="21" font-weight="bold" fill="#f3f4f6">ARA 107 · A história da demo, branch a branch</text>
+<text x="36" y="72" font-family="Verdana, sans-serif" font-size="13" fill="#9ca3af">5 commits no total, incluindo o merge que junta as duas linhas (simulação local)</text>
+<text x="36" y="122" font-family="Verdana, sans-serif" font-size="14" fill="#e5e7eb">main</text>
+<rect x="220" y="104" width="560" height="24" rx="12" fill="#f43f5e"/>
+<text x="794" y="121" font-family="Verdana, sans-serif" font-size="13" fill="#fecdd3">4 commit(s)</text>
+<text x="36" y="166" font-family="Verdana, sans-serif" font-size="14" fill="#e5e7eb">ideias</text>
+<rect x="220" y="148" width="140" height="24" rx="12" fill="#fb7185"/>
+<text x="374" y="165" font-family="Verdana, sans-serif" font-size="13" fill="#fecdd3">1 commit(s)</text>
+<text x="36" y="238" font-family="Verdana, sans-serif" font-size="12" fill="#6b7280">commit é uma foto · branch é um ponteiro · merge junta duas linhas do tempo</text>
+</svg>
